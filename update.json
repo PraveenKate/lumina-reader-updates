@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.1",
-    "url":  "https://praveenkate.github.io/lumina-reader-updates/lumina-web-1.0.1.zip",
-    "notes":  "First in-app OTA update test - everything ready!",
-    "releasedAt":  "2026-12-26T07:53:51Z"
+    "version":  "1.0.2",
+    "url":  "https://praveenkate.github.io/lumina-reader-updates/lumina-web-1.0.2.zip",
+    "notes":  "Bug fixes and improvements.",
+    "releasedAt":  "2026-12-26T07:55:19Z"
 }
